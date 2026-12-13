@@ -29,21 +29,7 @@ Projetos públicos que representam meu foco atual: produtos digitais, aplicaçõ
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🎯 LicitaRadar</h3>
-      <p>Plataforma de inteligência em compras públicas para assessores e empresas fornecedoras, com foco em descoberta de oportunidades e análise de editais apoiada por IA.</p>
-      <p>
-        <img src="https://img.shields.io/badge/status-backend%20MVP-orange" alt="Status: arquitetura do MVP">
-        <img src="https://img.shields.io/badge/IA-análise%20de%20editais-7B61FF" alt="IA: análise de editais">
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/React%20%7C%20TypeScript-planned-3178C6" alt="React e TypeScript planejados">
-        <img src="https://img.shields.io/badge/Python%20%7C%20FastAPI-planned-3776AB" alt="Python e FastAPI planejados">
-        <img src="https://img.shields.io/badge/PostgreSQL-planned-4169E1" alt="PostgreSQL planejado">
-      </p>
-      <p><a href="https://github.com/eubruno-coder/licitaradar">Ver repositório →</a> · API inicial em FastAPI com busca ao PNCP; frontend, persistência e IA ainda planejados.</p>
-    </td>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h3>🛍️ Portal de Pedidos</h3>
       <p>Cardápio digital mobile-first com personalização de produtos, carrinho, checkout e preparação de comanda para envio pelo WhatsApp. Evolução planejada para uma plataforma de gestão de pedidos.</p>
       <p>
@@ -130,11 +116,9 @@ Além dos produtos em desenvolvimento, mantenho repositórios de estudo que regi
 
 | Projeto | Escopo | Estado documentado |
 |---|---|---|
-| [Media Hub](https://github.com/eubruno-coder/media-hub) | Aplicativo desktop multimídia com C#, Avalonia UI e LibVLCSharp. | Alpha; build e reprodução no Windows pendentes de validação. |
 | [Projeto Compass 02](https://github.com/eubruno-coder/Projeto-Compass-02) | Laboratório de WordPress conteinerizado em arquitetura AWS. | Laboratório acadêmico documentado. |
 | [Projeto Final AWS](https://github.com/eubruno-coder/Projeto-Final) | Proposta de migração e modernização de arquitetura legada para AWS. | Arquitetura proposta e documentada; não representa infraestrutura implantada. |
 | [Monitor Financeiro](https://github.com/eubruno-coder/monitor-financeiro) | Dashboard estático que consulta dados tabulares do Google Sheets. | V1 de teste; leitura pública, sem backend. |
-| [Nginx Status Monitor](https://github.com/eubruno-coder/Project_nginx) | Automação Bash para consulta de serviço e geração de relatório. | Protótipo didático; revisão técnica pendente. |
 
 ## 🧰 Tecnologias e áreas de estudo
 
