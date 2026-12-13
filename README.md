@@ -45,7 +45,7 @@ Projetos públicos que representam meu foco atual: produtos digitais, aplicaçõ
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h3>📦 Delivery — Laboratório de Integração</h3>
       <p>Ambiente isolado para homologar fluxo de pedidos, painel Kanban, transições de status e sincronização entre dispositivos. Não é ambiente de produção.</p>
       <p>
@@ -58,20 +58,6 @@ Projetos públicos que representam meu foco atual: produtos digitais, aplicaçõ
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
       </p>
       <p><a href="https://eubruno-coder.github.io/delivery-laboratorio/">Abrir laboratório →</a> · <a href="https://github.com/eubruno-coder/delivery-laboratorio">Código-fonte</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧶 NCroch's — Portfólio Digital</h3>
-      <p>Site institucional e vitrine digital para uma marca de peças artesanais em crochê, com identidade visual própria, apresentação de coleções e estrutura responsiva.</p>
-      <p>
-        <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange" alt="Status: em desenvolvimento">
-        <img src="https://img.shields.io/badge/versão-V1-blue" alt="Versão V1">
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white" alt="HTML5">
-        <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white" alt="CSS3">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
-      </p>
-      <p><a href="https://github.com/eubruno-coder/site_ncrochs">Ver repositório →</a> · Site em construção.</p>
     </td>
   </tr>
 </table>
