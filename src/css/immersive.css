@@ -36,3 +36,20 @@ body::after{content:"";position:fixed;inset:0;z-index:10;pointer-events:none;opa
 @media(max-width:800px){.platform-hero{min-height:410px}.hero-copy h1{font-size:clamp(39px,10vw,56px)}.hero-orbit{opacity:.18}.metrics-grid .metric-card:hover,.module-card:hover,.project-card:hover,.repo-card:hover,.info-card:hover{transform:translateY(-2px)}}
 @media(max-width:430px){.platform-hero{min-height:420px;padding:28px 22px}.platform-hero .hero-copy h1{font-size:clamp(37px,10vw,44px)}.hero-actions{align-items:stretch}.hero-actions a{justify-content:center}.eyebrow{letter-spacing:.15em}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal-ready .reveal-item{opacity:1;transform:none;filter:none}#ambient-canvas{display:none}}
+
+/* iOS Safari: keep gradient text clipped to glyphs, not the inline box */
+.hero-copy h1 span,
+.welcome-panel h1 span {
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  background-repeat: no-repeat;
+}
+@supports (-webkit-touch-callout: none) {
+  .platform-hero .hero-copy h1 span {
+    display: inline;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+}
