@@ -6,8 +6,7 @@ const faqGroups = [
     {q:"O que encontro nesta plataforma?",a:"Você pode explorar o perfil profissional, os estudos em Cloud, o Development Lab, os projetos, os repositórios públicos do GitHub, a formação, a experiência e os canais de contato."}
   ]},
   {id:"projetos",label:"Projetos",questions:[
-    {q:"Quais projetos estão em destaque?",a:"Entre as iniciativas públicas estão LicitaRadar, Menu Lanchonete, NCroch’s, Delivery Laboratório e outros projetos e laboratórios. Consulte a área Projetos para ver descrições, tecnologias e links atualizados."},
-    {q:"O que é o LicitaRadar?",a:"É um buscador regional de editais de compras públicas, em desenvolvimento. A proposta inclui localizar oportunidades e facilitar a compreensão dos editais."},
+    {q:"Quais projetos estão em destaque?",a:"O catálogo reúne aplicações, produtos digitais, estudos e laboratórios técnicos. Consulte a área Projetos para ver descrições, tecnologias, estágio de desenvolvimento e links atualizados."},
     {q:"Os projetos estão todos concluídos?",a:"Não. O catálogo diferencia projetos em desenvolvimento, protótipos, estudos e laboratórios. O status apresentado em cada cartão indica o estágio informado."},
     {q:"Onde posso ver o código-fonte?",a:"Abra a área Projetos para acessar os links de cada iniciativa ou use o módulo GitHub Explorer para consultar os repositórios públicos diretamente no GitHub."}
   ]},
