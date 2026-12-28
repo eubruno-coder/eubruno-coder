@@ -98,19 +98,5 @@
     "type": "original",
     "status": "V1",
     "evidence": "Código-fonte e funcionalidades documentadas"
-  },
-  {
-    "name": "NCroch's — Portfólio Digital",
-    "description": "Site institucional e portfólio digital para marca de peças artesanais em crochê, com identidade visual, apresentação de produtos e estrutura responsiva.",
-    "url": "https://github.com/eubruno-coder/site_ncrochs",
-    "tags": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Web design"
-    ],
-    "type": "original",
-    "status": "Em desenvolvimento",
-    "evidence": "Código-fonte e estrutura visual documentada"
   }
 ]
