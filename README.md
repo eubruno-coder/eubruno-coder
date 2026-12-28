@@ -14,6 +14,17 @@ Minha trajetória começou em **Customer Experience**, experiência que trouxe u
 
 > **Da necessidade à solução:** entender o problema, construir, testar, melhorar e documentar.
 
+## 💡 Além do código — o arquiteto das ideias
+
+Acredito que bons projetos começam com curiosidade, inquietação e a coragem de imaginar possibilidades.
+
+Gosto de questionar o convencional, conectar ideias e enxergar soluções onde ainda existe apenas um problema a resolver. Uso a inteligência artificial como parceira criativa e técnica para explorar caminhos, estruturar possibilidades e acelerar a transformação dessas ideias em projetos.
+
+> **Eu sou o arquiteto das ideias. A IA é minha parceira na construção.**
+
+A visão, as perguntas e a direção criativa partem de mim. A construção acontece em colaboração — com experimentação, pensamento crítico, validação e evolução contínua.
+
+
 ## 💼 O que eu construo
 
 - **Experiências digitais para negócios:** sites, portfólios e interfaces responsivas.
