@@ -1,5 +1,9 @@
 # 👋 Olá! Eu sou Bruno Pereira da Silva
 
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Ideias que inspiram. Soluções que transformam. Toda grande realização começa com uma ideia que alguém decidiu não abandonar." width="100%">
+</p>
+
 **Desenvolvimento de software • Soluções digitais para negócios • Tecnologia aplicada a problemas reais**
 
 [![Área](https://img.shields.io/badge/área-desenvolvimento%20de%20software-blue)](#o-que-eu-construo)
